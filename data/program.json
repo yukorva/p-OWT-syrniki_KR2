@@ -6,7 +6,7 @@
  "student": {
   "name": "Коробейникова Юлия Владимировна",
   "email": "yvkorobeynikova@edu.hse.ru",
-  "photo": "img/student.svg",
+  "photo": "img/me.png",
   "links": [
    {
     "title": "Контрольная 1", 
@@ -14,7 +14,7 @@
    },
    {
     "title": "Контрольная 2",
-    "url": ""
+    "url": "https://github.com/yukorva/p-OWT-syrniki_KR2"
    }
   ]
  },
