@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Заказ</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+<div id="nav"></div>
+<div class="wrap">
+<div class="hero"><div class="t">Оформить заказ</div></div>
+
+<form class="form" id="orderForm" action="https://www.bing.com/search" method="get">
+<div class="sub">
+    <a href="#s1">Раздел 1</a>
+    <a href="#s2">Раздел 2</a>
+    <a href="#top">К началу страницы</a></div>
+<div class="sec" id="s1">
+<div class="h">Раздел 1. Получатель и способ получения</div>
+<div class="fld"><label class="lab" for="n">Ваше имя</label><input class="inp" id="n" type="text" name="customer_name" value="Анна Иванова" required></div>
+<input type="hidden" id="q" name="q" value="Анна Иванова">
+<div class="fld"><span class="lab">Способ получения</span>
+<label class="opt"><input type="radio" name="delivery_method" value="courier" checked> Курьер</label>
+<label class="opt"><input type="radio" name="delivery_method" value="pickup"> Самовывоз</label></div>
+<br><a class="up" href="#top">К началу страницы</a>
+</div>
+
+<div class="sec" id="s2">
+<div class="h">Раздел 2. Состав заказа</div>
+<div class="grid" id="sets"></div>
+<div id="msg" class="msg"></div>
+<button class="btn" type="submit">В корзину</button>
+<br><a class="up" href="#top">К началу страницы</a>
+</div>
+
+</form>
+</div>
+<div class="foot" id="foot"></div>
+<script src="js/nav.js"></script>
+<script src="js/order.js"></script>
+</body>
+</html>

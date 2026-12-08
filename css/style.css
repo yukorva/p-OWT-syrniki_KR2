@@ -1,0 +1,61 @@
+body{margin:8px;font-family:"Times New Roman",Times,serif;font-size:16px;color:#000;background:#fff}
+img{max-width:100%}
+
+/* шапка и меню */
+.logo{border:1px solid #ccc;text-align:center;font-weight:bold;font-size:19px;padding:30px 16px;margin-bottom:8px}
+.burger{display:none;width:100%;margin-bottom:8px;padding:8px;border:1px solid #ccc;background:#fff;font:inherit;cursor:pointer}
+.menu{display:flex;justify-content:space-around;flex-wrap:wrap;gap:12px;border:1px solid #ccc;padding:30px 16px;margin-bottom:8px}
+.menu a{border:1px solid #ccc;padding:8px 12px}
+.menu a:hover{background:#eee}
+.menu a.current{background:#ddd}
+
+/* содержимое */
+.wrap{border:1px solid #ccc;padding:16px 24px;margin-bottom:8px}
+.hero .t{text-align:center;font-weight:bold;font-size:19px;margin:16px 0}
+.sub{display:flex;flex-wrap:wrap;gap:16px;margin:8px 0}
+.sec{margin:16px 0}
+.sec .h{font-weight:bold;font-size:19px;margin-bottom:6px}
+.up{display:inline-block;margin-top:6px}
+a:hover{background:#eee}
+
+/* карточки наборов */
+.grid{display:flex;flex-wrap:wrap;gap:20px}
+.item{flex:1 1 220px;max-width:calc(25% - 15px);border:1px solid #999;padding:12px;display:flex;flex-direction:column}
+.item img{width:100%;height:170px;object-fit:contain}
+.item .b{display:flex;flex-direction:column;gap:6px;flex:1}
+.item .n{font-weight:bold}
+.item .d{flex:1}
+
+/* страница студента */
+.row{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}
+.photo{width:180px;height:220px;object-fit:cover}
+.info{flex:1 1 260px}
+.info .nm{font-size:19px;font-weight:bold;margin-bottom:6px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.links a{border:1px solid #ccc;padding:6px 12px}
+
+/* форма */
+.fld{margin-bottom:16px}
+.lab{display:block;font-weight:bold;margin-bottom:4px}
+.inp{width:100%;padding:4px 6px;border:1px solid #767676;font:inherit}
+.opt{display:inline-block;margin:4px 32px 4px 0}
+.qty{display:flex;align-items:center;gap:8px}
+.sn{width:72px;padding:4px 6px;border:1px solid #767676;font:inherit}
+.btn{padding:6px 16px;border:1px solid #767676;background:#efefef;font:inherit;cursor:pointer}
+.btn:hover{background:#ddd}
+.msg{color:#f62a48;margin-bottom:10px}
+
+/* подвал */
+.foot{border:1px solid #ccc;padding:24px;margin-bottom:8px}
+
+/* планшет и телефон */
+@media(max-width:1000px){.item{max-width:calc(50% - 10px)}} /*если экран уже 1000 пикселей, применяй что внутри скобок. карточка не может быть шире половины ряда и карточки встают по две в ряд. Минус 10px нужен из-за промежутка между ними (20px пополам). */
+@media(max-width:700px){ /*то же самое, только уже 700 пикс*/ 
+.burger{display:block}
+.menu{display:none;flex-direction:column;padding:12px}
+.menu.open{display:flex} /*когда меню открыто, оно становится видимым*/
+.wrap{padding:12px} /*контент сужается до 12 пикселей от краев*/
+.item{max-width:100%} /*карточка растягивается на всю ширину ряда*/
+.photo{width:100%;height:260px} /*фото студента растягивается на всю ширину, высота 260 пикселей*/
+}
+.logo{background:linear-gradient(rgba(255,255,255,.75),rgba(255,255,255,.75)),url(../img/fon.png) center/cover;padding:50px 16px}
